@@ -1,6 +1,6 @@
 # User Interface (UI) Tests
 
-This set of UI tests, located in the `ui/` and `visual/` directories, is designed to thoroughly evaluate various aspects of the user interface, including layout, usability, responsiveness, and visual elements.
+This set of UI tests, located in `tests/ui/` with visual coverage in `tests/visual/`, evaluates layout, usability, responsiveness, and visual elements across the SauceDemo flows.
 
 ## UI Test Scenarios
 

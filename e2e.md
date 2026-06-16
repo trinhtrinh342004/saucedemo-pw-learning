@@ -1,5 +1,5 @@
 # End-to-End (E2E) Tests
-E2E tests, located in `e2e/`, aim to verify the complete functionality of the application. They cover scenarios such as user authentication, navigation, and interactions with different pages.
+E2E tests, located in `tests/e2e/`, verify complete application flows. They cover scenarios such as user authentication, navigation, cart management, checkout, and interactions with different pages.
 
 ## E2E scenarios
 
