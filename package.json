@@ -1,12 +1,25 @@
 {
   "name": "sauce-demo",
   "version": "1.0.0",
-  "description": "",
+  "description": "Playwright learning project for SauceDemo end-to-end, UI, and visual tests.",
   "main": "index.js",
-  "scripts": {},
-  "keywords": [],
+  "scripts": {
+    "test": "playwright test",
+    "test:e2e": "playwright test --project=\"e2e standard user\" --project=\"e2e error user\"",
+    "test:ui": "playwright test --project=/^UI/",
+    "test:visual": "playwright test --project=/^visual/",
+    "test:update-snapshots": "playwright test --grep \"@create-snapshots\" --update-snapshots"
+  },
+  "keywords": [
+    "playwright",
+    "saucedemo",
+    "testing"
+  ],
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
     "@playwright/test": "^1.40.0",
     "@types/node": "^20.10.0"
